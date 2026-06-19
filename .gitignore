@@ -1,0 +1,17 @@
+build/
+install/
+log/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+*.bag
+*.db3
+*.sqlite3
+*.pt
+*.pth
+*.onnx
